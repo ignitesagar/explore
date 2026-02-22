@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Gupta — PM, Builder, Tinkerer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">SG ✌️</a>
+            <ul class="nav-links">
+                <li><a href="#about">about</a></li>
+                <li><a href="#work">work</a></li>
+                <li><a href="#projects">side quests</a></li>
+                <li><a href="#skills">toolkit</a></li>
+                <li><a href="#contact">say hi</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+            <div class="container">
+            <div class="hero-content">
+                <p class="hero-wave">hey there 👋</p>
+                <h1 class="hero-name">I'm <span class="highlight">Sagar Gupta</span></h1>
+                <h2 class="hero-title">Product Manager @ <span class="groww-tag">Groww</span></h2>
+                <p class="hero-description">
+                    I build things that make money move faster, safer, and smoother. 
+                    IIT Delhi grad turned PM who loves turning gnarly fintech problems 
+                    into delightfully simple experiences. ✨
+                </p>
+                <div class="hero-cta">
+                    <a href="#work" class="btn btn-primary">see what i've shipped 🚀</a>
+                    <a href="#contact" class="btn btn-outline">let's chat ☕</a>
+                </div>
+                <div class="hero-chips">
+                    <span class="chip">📍 Bengaluru</span>
+                    <span class="chip">🎓 IIT Delhi '23</span>
+                    <span class="chip">💼 2+ yrs PM</span>
+                    <span class="chip">🚀 ex-Founder</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-emoji-grid">
+                    <span class="floating-emoji" style="--delay: 0s; --x: 20%; --y: 15%;">📊</span>
+                    <span class="floating-emoji" style="--delay: 1s; --x: 70%; --y: 25%;">💰</span>
+                    <span class="floating-emoji" style="--delay: 2s; --x: 40%; --y: 60%;">🔥</span>
+                    <span class="floating-emoji" style="--delay: 0.5s; --x: 80%; --y: 70%;">📈</span>
+                    <span class="floating-emoji" style="--delay: 1.5s; --x: 25%; --y: 80%;">⚡</span>
+                    <span class="floating-emoji" style="--delay: 2.5s; --x: 60%; --y: 40%;">🎯</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">the tldr about me 🙋‍♂️</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a Product Manager at <strong>Groww</strong>, where I own Pledge, Money & Risk systems — 
+                        basically the plumbing that keeps India's fastest-growing brokerage running smoothly. 💸
+                    </p>
+                    <p>
+                        Before going corporate, I was a <strong>founder</strong> — built RankersPrep from scratch, 
+                        a 1-on-1 mentorship platform for JEE/NEET aspirants. 25K+ sessions, 500+ subscribers, 
+                        and a team of 50+ mentors from IIT/AIIMS. Wild ride. 🎢
+                    </p>
+                    <p>
+                        I studied <strong>Mechanical Engineering at IIT Delhi</strong> (because why not pick the 
+                        hardest branch and then not use it 😄). JEE Advanced AIR 1377 got me there.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">₹1,650 Cr</span>
+                        <span class="stat-label">Pledge Book Grown</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">53%</span>
+                        <span class="stat-label">Growth in 8 Months</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">150K+</span>
+                        <span class="stat-label">Daily Visits on Balance</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">25K+</span>
+                        <span class="stat-label">Mentorship Sessions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section work">
+        <div class="container">
+            <h2 class="section-title">stuff i've shipped at groww 🛠️</h2>
+            <p class="section-subtitle">Product Manager — Pledge, Money & Risk · July 2023 – Present</p>
+            <div class="work-grid">
+                <div class="work-card">
+                    <div class="work-emoji">💎</div>
+                    <h3>Pledge = Instant Balance</h3>
+                    <p>Made margin addition real-time — Groww became the <strong>only broker</strong> with instant margin unlocks. Grew pledge book to ₹1,650 Cr with 53% growth in 8 months.</p>
+                    <div class="work-metrics">
+                        <span class="metric">10X page visits</span>
+                        <span class="metric">3X daily txns</span>
+                        <span class="metric">+10% conversion</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-emoji">🆕</div>
+                    <h3>Mutual Fund Pledge (0→1)</h3>
+                    <p>Launched MF Pledge in 2 months, coordinating 5 teams. Industry-first instant balance for pledged MFs — expected to add ₹1,000 Cr+ to pledge book.</p>
+                    <div class="work-metrics">
+                        <span class="metric">0→1 launch</span>
+                        <span class="metric">5 teams</span>
+                        <span class="metric">₹1,000 Cr+ expected</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-emoji">🏦</div>
+                    <h3>Cashless Stock Buying (MTF)</h3>
+                    <p>Unlocked pledge balance for MTF — buy stocks without cash. Added ₹200 Cr to MTF book in month one, 16% bump in interest income.</p>
+                    <div class="work-metrics">
+                        <span class="metric">₹200 Cr in M1</span>
+                        <span class="metric">+16% interest</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-emoji">💰</div>
+                    <h3>Balance Experience Revamp</h3>
+                    <p>Redesigned Groww's balance page. "Today's Activity" pulls 150K+ daily visits with a CSAT of 5.06/7. Users love the transparency.</p>
+                    <div class="work-metrics">
+                        <span class="metric">150K+ daily visits</span>
+                        <span class="metric">5.06/7 CSAT</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-emoji">🛡️</div>
+                    <h3>Expiry-Day Square-Off Engine</h3>
+                    <p>Built from scratch to protect ₹150 Cr monthly debit risk. Replaced manual liquidation — cut time from 2 hours to 5 minutes, reduced auto-square-offs by 45%.</p>
+                    <div class="work-metrics">
+                        <span class="metric">2h → 5min</span>
+                        <span class="metric">-45% square-offs</span>
+                        <span class="metric">₹150 Cr protected</span>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <div class="work-emoji">⚡</div>
+                    <h3>Expiry Day FnO Unlock</h3>
+                    <p>Designed safe risk flows to allow fresh Stock FnO positions on expiry day. Groww = first broker to do this. 100K+ extra orders unlocked.</p>
+                    <div class="work-metrics">
+                        <span class="metric">100K+ orders</span>
+                        <span class="metric">industry first 🏆</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIDE QUESTS -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">side quests & past lives 🎮</h2>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ff6b6b, #feca57);">
+                        <span class="project-badge">founder mode 🔥</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>RankersPrep Learning Pvt Ltd</h3>
+                        <p class="project-period">Sept 2020 – Dec 2022 · Delhi</p>
+                        <p>Built a 1-on-1 mentorship platform for JEE/NEET aspirants from zero. Recruited and trained 50+ mentors from IIT/AIIMS. Partnered with Jio Embibe for a personalised testing platform.</p>
+                        <div class="project-tags">
+                            <span class="tag">25K+ sessions</span>
+                            <span class="tag">₹20L revenue</span>
+                            <span class="tag">500+ subscribers</span>
+                            <span class="tag">4K+ leads</span>
+                            <span class="tag">100K+ YT views</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a29bfe, #6c5ce7);">
+                        <span class="project-badge">🎓</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>IIT Delhi · B.Tech Mech</h3>
+                        <p class="project-period">July 2019 – July 2023 · CGPA 7.608</p>
+                        <p>JEE Advanced AIR 1377 · JEE Mains 99.76%ile. Studied mechanical engineering, discovered product management, and never looked back.</p>
+                        <div class="project-tags">
+                            <span class="tag">AIR 1377</span>
+                            <span class="tag">99.76%ile</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #55efc4, #00b894);">
+                        <span class="project-badge">🤝</span>
+                    </div>
+                    <div class="project-info">
+                        <h3>Social Impact</h3>
+                        <p>Collaborated with a school to mentor 100+ underprivileged students from Jharkhand. Because giving back is non-negotiable. 💚</p>
+                        <div class="project-tags">
+                            <span class="tag">100+ students</span>
+                            <span class="tag">mentorship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">my toolkit 🧰</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🎯</div>
+                    <h3>Product Craft</h3>
+                    <p>Roadmapping, A/B experimentation, stakeholder alignment, policy influence, customer-first decisions</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">💹</div>
+                    <h3>Fintech Domain</h3>
+                    <p>Risk-tech, margin infra, pledge/collateral, MTF, FnO trading, trading platforms</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3>Data & Analytics</h3>
+                    <p>SQL, BigQuery, Metabase — I let data do the talking (most of the time)</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Design</h3>
+                    <p>Figma for wireframes, prototypes, and the occasional pixel-perfect argument</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🚀</div>
+                    <h3>0→1 Building</h3>
+                    <p>Founded a startup, launched products from scratch, comfortable with ambiguity</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🤝</div>
+                    <h3>Cross-functional</h3>
+                    <p>Led 5+ team launches, go-to PM for risk systems, unblocked critical launches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">say hi! 👋</h2>
+            <p class="contact-description">
+                Whether it's a cool product idea, a collab, or just vibing about fintech — I'm all ears. 
+                Drop me a line and let's make something awesome together.
+            </p>
+            <div class="contact-cards">
+                <a href="mailto:sagar94065@gmail.com" class="contact-card">
+                    <span class="contact-icon">📧</span>
+                    <h4>Email</h4>
+                    <p>sagar94065@gmail.com</p>
+                </a>
+                <a href="https://linkedin.com/in/sagar-gupta-iitd" target="_blank" class="contact-card">
+                    <span class="contact-icon">💼</span>
+                    <h4>LinkedIn</h4>
+                    <p>sagar-gupta-iitd</p>
+                </a>
+                <a href="tel:+919406570543" class="contact-card">
+                    <span class="contact-icon">📱</span>
+                    <h4>Phone</h4>
+                    <p>+91-9406570543</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>built with ☕ and vibes by sagar · 2026</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

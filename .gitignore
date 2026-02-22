@@ -1,0 +1,15 @@
+# Local Netlify folder
+.netlify
+
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# macOS
+.DS_Store
